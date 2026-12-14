@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Dados locais (a base de exemplo já está no repo; outros CSVs, não)
+data/*.csv
+!data/precos_exemplo.csv
+
+# Jupyter / editores
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
