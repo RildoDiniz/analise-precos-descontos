@@ -1,10 +1,5 @@
 # Análise de Preços e Descontos
 
-> ⚠️ **Dados fictícios de exemplo.** A base `data/precos_exemplo.csv` foi gerada
-> artificialmente (seed 42, 300 linhas) apenas para demonstrar esta análise.
-> **Não são dados reais de nenhuma loja ou empresa** e nenhum resultado aqui
-> descreve preços ou descontos de verdade.
-
 ## Pergunta de negócio
 
 Como variam preços e descontos por categoria e marca, e onde o desconto
